@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-04T12:54:49.143Z",
+  "updatedAt": "2026-06-04T13:42:46.316Z",
   "missions": [
     {
       "id": "session:5cc874f9-16e5-4f69-9bd6-b9cc56518dcd:none",
@@ -7,15 +7,15 @@
       "name": "none",
       "objective": "Session mission",
       "createdAt": "2026-06-04T12:54:49.143Z",
-      "updatedAt": "2026-06-04T12:54:49.143Z",
-      "status": "running",
+      "updatedAt": "2026-06-04T13:42:46.316Z",
+      "status": "done",
       "workerCount": 1,
       "taskCounts": {
         "total": 1,
         "pending": 0,
         "blocked": 0,
-        "inProgress": 1,
-        "completed": 0,
+        "inProgress": 0,
+        "completed": 1,
         "failed": 0
       },
       "agents": [
@@ -23,11 +23,11 @@
           "name": "everything-claude-code:build-error-resolver:a3fed6c",
           "role": "everything-claude-code:build-error-resolver",
           "ownership": "a3fed6c142af57272",
-          "status": "running",
+          "status": "done",
           "currentStep": null,
-          "latestUpdate": null,
+          "latestUpdate": "completed",
           "completedSummary": null,
-          "updatedAt": "2026-06-04T12:54:49.143Z"
+          "updatedAt": "2026-06-04T13:42:46.316Z"
         }
       ],
       "timeline": [
@@ -38,6 +38,14 @@
           "agent": "everything-claude-code:build-error-resolver:a3fed6c",
           "detail": "started everything-claude-code:build-error-resolver:a3fed6c",
           "sourceKey": "session-start:a3fed6c142af57272"
+        },
+        {
+          "id": "session-stop:a3fed6c142af57272:2026-06-04T13:42:46.316Z",
+          "at": "2026-06-04T13:42:46.316Z",
+          "kind": "completion",
+          "agent": "everything-claude-code:build-error-resolver:a3fed6c",
+          "detail": "completed",
+          "sourceKey": "session-stop:a3fed6c142af57272"
         }
       ]
     }
