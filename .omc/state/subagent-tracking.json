@@ -1,0 +1,15 @@
+{
+  "agents": [
+    {
+      "agent_id": "a3fed6c142af57272",
+      "agent_type": "everything-claude-code:build-error-resolver",
+      "started_at": "2026-06-04T12:54:49.143Z",
+      "parent_mode": "none",
+      "status": "running"
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 0,
+  "total_failed": 0,
+  "last_updated": "2026-06-04T12:54:49.246Z"
+}

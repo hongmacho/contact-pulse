@@ -1,0 +1,45 @@
+{
+  "updatedAt": "2026-06-04T12:54:49.143Z",
+  "missions": [
+    {
+      "id": "session:5cc874f9-16e5-4f69-9bd6-b9cc56518dcd:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-06-04T12:54:49.143Z",
+      "updatedAt": "2026-06-04T12:54:49.143Z",
+      "status": "running",
+      "workerCount": 1,
+      "taskCounts": {
+        "total": 1,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 1,
+        "completed": 0,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "everything-claude-code:build-error-resolver:a3fed6c",
+          "role": "everything-claude-code:build-error-resolver",
+          "ownership": "a3fed6c142af57272",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-06-04T12:54:49.143Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:a3fed6c142af57272:2026-06-04T12:54:49.143Z",
+          "at": "2026-06-04T12:54:49.143Z",
+          "kind": "update",
+          "agent": "everything-claude-code:build-error-resolver:a3fed6c",
+          "detail": "started everything-claude-code:build-error-resolver:a3fed6c",
+          "sourceKey": "session-start:a3fed6c142af57272"
+        }
+      ]
+    }
+  ]
+}
